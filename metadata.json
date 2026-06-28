@@ -1,0 +1,6 @@
+{
+  "name": "MechRight",
+  "description": "Asynkron felsökning för mekaniker med röst, bild och video. AI-stöttat beslutsstöd baserat på tekniska manualer.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
